@@ -86,7 +86,7 @@ A farmer in a remote village with zero connectivity gets the same quality of ans
 
 </details>
 
-<br/>
+<br/>   
 
 <details>
 <summary><b>Pillar 3 — Emotional Context RAG &nbsp;·&nbsp; Detects HOW you feel, not just WHAT you ask</b></summary>
